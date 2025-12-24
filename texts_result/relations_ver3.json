@@ -1,0 +1,4189 @@
+[
+  {
+    "node1": "love",
+    "node2": "me",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "romance",
+      "longing",
+      "devotion"
+    ],
+    "dominant_emotion": "love",
+    "symbolic_layer": "adoration, affection",
+    "typical_lexicon": [
+      "you",
+      "always",
+      "true",
+      "please"
+    ],
+    "song_title": "Love Me Do",
+    "song_year": 1962,
+    "song_date": "17 Oct"
+  },
+  {
+    "node1": "love",
+    "node2": "do",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "romance",
+      "pleading",
+      "desperation"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "request, entreaty",
+    "typical_lexicon": [
+      "please",
+      "you",
+      "always",
+      "true"
+    ],
+    "song_title": "Love Me Do",
+    "song_year": 1962,
+    "song_date": "17 Oct"
+  },
+  {
+    "node1": "someone",
+    "node2": "to love",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "desire",
+      "aloneness",
+      "connection"
+    ],
+    "dominant_emotion": "sadness",
+    "symbolic_layer": "longing, isolation",
+    "typical_lexicon": [
+      "love",
+      "you",
+      "new",
+      "someone"
+    ],
+    "song_title": "Love Me Do",
+    "song_year": 1962,
+    "song_date": "17 Oct"
+  },
+  {
+    "node1": "somebody",
+    "node2": "new",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "change",
+      "novelty",
+      "discovery"
+    ],
+    "dominant_emotion": "curiosity",
+    "symbolic_layer": "growth, renewal",
+    "typical_lexicon": [
+      "love",
+      "you",
+      "someone",
+      "true"
+    ],
+    "song_title": "Love Me Do",
+    "song_year": 1962,
+    "song_date": "17 Oct"
+  },
+  {
+    "node1": "always",
+    "node2": "be true",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "commitment",
+      "loyalty",
+      "devotion"
+    ],
+    "dominant_emotion": "faithfulness",
+    "symbolic_layer": "pledge, promise",
+    "typical_lexicon": [
+      "love",
+      "me",
+      "you",
+      "do"
+    ],
+    "song_title": "Love Me Do",
+    "song_year": 1962,
+    "song_date": "17 Oct"
+  },
+  {
+    "node1": "whoa",
+    "node2": "love me do",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "pleading",
+      "desperation",
+      "longing"
+    ],
+    "dominant_emotion": "anguish",
+    "symbolic_layer": "entreaty, supplication",
+    "typical_lexicon": [
+      "please",
+      "you",
+      "always",
+      "true"
+    ],
+    "song_title": "Love Me Do",
+    "song_year": 1962,
+    "song_date": "17 Oct"
+  },
+  {
+    "node1": "yeah",
+    "node2": "love me do",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "agreement",
+      "acceptance",
+      "assent"
+    ],
+    "dominant_emotion": "satisfaction",
+    "symbolic_layer": "affirmation, confirmation",
+    "typical_lexicon": [
+      "you",
+      "me",
+      "do",
+      "always"
+    ],
+    "song_title": "Love Me Do",
+    "song_year": 1962,
+    "song_date": "17 Oct"
+  },
+  {
+    "node1": "last night",
+    "node2": "said these words",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "pleading",
+      "romance",
+      "disappointment",
+      "unrequited love"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "expression of vulnerability",
+    "typical_lexicon": [
+      "girl",
+      "words",
+      "cmon",
+      "please",
+      "me"
+    ],
+    "song_title": "Please Please Me",
+    "song_year": 1963,
+    "song_date": "23 Jan"
+  },
+  {
+    "node1": "you never even try",
+    "node2": "girl",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "disappointment",
+      "unrequited love",
+      "romance"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "perception of disinterest",
+    "typical_lexicon": [
+      "never even try",
+      "girl",
+      "words",
+      "cmon",
+      "please"
+    ],
+    "song_title": "Please Please Me",
+    "song_year": 1963,
+    "song_date": "23 Jan"
+  },
+  {
+    "node1": "c'mon c'mon",
+    "node2": "please please me",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "pleading",
+      "romance"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "expression of urgency and desire",
+    "typical_lexicon": [
+      "cmon",
+      "please",
+      "me"
+    ],
+    "song_title": "Please Please Me",
+    "song_year": 1963,
+    "song_date": "23 Jan"
+  },
+  {
+    "node1": "rain in my heart",
+    "node2": "my heart",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "unrequited love",
+      "disappointment"
+    ],
+    "dominant_emotion": "sorrow",
+    "symbolic_layer": "expression of emotional pain and distress",
+    "typical_lexicon": [
+      "heart",
+      "pain",
+      "distress",
+      "pleading"
+    ],
+    "song_title": "Please Please Me",
+    "song_year": 1963,
+    "song_date": "23 Jan"
+  },
+  {
+    "node1": "please me",
+    "node2": "like I please you",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "romance",
+      "unrequited love"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "expression of desire for reciprocation and mutual understanding",
+    "typical_lexicon": [
+      "please",
+      "you",
+      "me"
+    ],
+    "song_title": "Please Please Me",
+    "song_year": 1963,
+    "song_date": "23 Jan"
+  },
+  {
+    "node1": "love",
+    "node2": "you",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "romance",
+      "affection",
+      "attachment"
+    ],
+    "dominant_emotion": "tenderness",
+    "symbolic_layer": "unconditional acceptance",
+    "typical_lexicon": [
+      "heart",
+      "arms",
+      "lips",
+      "satisfied",
+      "along"
+    ],
+    "song_title": "From Me to You",
+    "song_year": 1963,
+    "song_date": "24 Apr"
+  },
+  {
+    "node1": "call on me",
+    "node2": "send it along",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "communication",
+      "connection",
+      "support"
+    ],
+    "dominant_emotion": "helpfulness",
+    "symbolic_layer": "service and dedication",
+    "typical_lexicon": [
+      "anything",
+      "want",
+      "love",
+      "along"
+    ],
+    "song_title": "From Me to You",
+    "song_year": 1963,
+    "song_date": "24 Apr"
+  },
+  {
+    "node1": "arms that long to hold you",
+    "node2": "lips that long to kiss you",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "physical affection",
+      "sensuality"
+    ],
+    "dominant_emotion": "passion",
+    "symbolic_layer": "desire and intimacy",
+    "typical_lexicon": [
+      "hold",
+      "kiss",
+      "keep",
+      "by my side"
+    ],
+    "song_title": "From Me to You",
+    "song_year": 1963,
+    "song_date": "24 Apr"
+  },
+  {
+    "node1": "with love from me to you",
+    "node2": "",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "dedication",
+      "commitment"
+    ],
+    "dominant_emotion": "sincerity",
+    "symbolic_layer": "transcendence and unity",
+    "typical_lexicon": [
+      "love",
+      "me",
+      "you",
+      "along"
+    ],
+    "song_title": "From Me to You",
+    "song_year": 1963,
+    "song_date": "24 Apr"
+  },
+  {
+    "node1": "to you, to you, to you",
+    "node2": "",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "repetition",
+      "emphasis"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "inseparability and unity",
+    "typical_lexicon": [
+      "love",
+      "me",
+      "you",
+      "along"
+    ],
+    "song_title": "From Me to You",
+    "song_year": 1963,
+    "song_date": "24 Apr"
+  },
+  {
+    "node1": "ocean",
+    "node2": "sea",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "Bonnie",
+      "longing",
+      "separation"
+    ],
+    "dominant_emotion": "sorrow",
+    "symbolic_layer": "limitless, expansive space",
+    "typical_lexicon": [
+      "lies",
+      "over",
+      "my",
+      "Bonnie",
+      "me"
+    ],
+    "song_title": "My Bonnie",
+    "song_year": 1963,
+    "song_date": "12 Jun"
+  },
+  {
+    "node1": "Bonnie",
+    "node2": "ocean",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "love",
+      "longing",
+      "separation"
+    ],
+    "dominant_emotion": "yearning",
+    "symbolic_layer": "idealized, unattainable love",
+    "typical_lexicon": [
+      "lies",
+      "over",
+      "my",
+      "sea",
+      "me"
+    ],
+    "song_title": "My Bonnie",
+    "song_year": 1963,
+    "song_date": "12 Jun"
+  },
+  {
+    "node1": "bring back",
+    "node2": "Bonnie",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "love",
+      "longing",
+      "separation"
+    ],
+    "dominant_emotion": "sorrow",
+    "symbolic_layer": "reunification, return to comfort",
+    "typical_lexicon": [
+      "my",
+      "to",
+      "me",
+      "ocean",
+      "sea"
+    ],
+    "song_title": "My Bonnie",
+    "song_year": 1963,
+    "song_date": "12 Jun"
+  },
+  {
+    "node1": "lies over",
+    "node2": "ocean",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "separation",
+      "distance",
+      "longing"
+    ],
+    "dominant_emotion": "sadness",
+    "symbolic_layer": "impassable distance, inaccessibility",
+    "typical_lexicon": [
+      "my",
+      "Bonnie",
+      "sea",
+      "me"
+    ],
+    "song_title": "My Bonnie",
+    "song_year": 1963,
+    "song_date": "12 Jun"
+  },
+  {
+    "node1": "ocean",
+    "node2": "sea",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "geographical",
+      "distance",
+      "separation"
+    ],
+    "dominant_emotion": "sadness",
+    "symbolic_layer": "natural barriers, obstacles to connection",
+    "typical_lexicon": [
+      "lies",
+      "over",
+      "my",
+      "Bonnie",
+      "me"
+    ],
+    "song_title": "My Bonnie",
+    "song_year": 1963,
+    "song_date": "12 Jun"
+  },
+  {
+    "node1": "she",
+    "node2": "you",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "love",
+      "heartbreak",
+      "apology"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "intimacy",
+    "typical_lexicon": [
+      "love",
+      "heartbreak",
+      "apologize",
+      "glad",
+      "hurt"
+    ],
+    "song_title": "She Loves You",
+    "song_year": 1963,
+    "song_date": "04 Sep"
+  },
+  {
+    "node1": "love",
+    "node2": "hurt",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "pain",
+      "suffering"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "emotional pain",
+    "typical_lexicon": [
+      "heartbreak",
+      "sadness",
+      "tears",
+      "pity"
+    ],
+    "song_title": "She Loves You",
+    "song_year": 1963,
+    "song_date": "04 Sep"
+  },
+  {
+    "node1": "apologize",
+    "node2": "glad",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "reconciliation",
+      "forgiveness"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "redemption",
+    "typical_lexicon": [
+      "sorry",
+      "makeup",
+      "new start",
+      "relief"
+    ],
+    "song_title": "She Loves You",
+    "song_year": 1963,
+    "song_date": "04 Sep"
+  },
+  {
+    "node1": "pride",
+    "node2": "hurt",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "pain",
+      "shame"
+    ],
+    "dominant_emotion": "guilt",
+    "symbolic_layer": "self-awareness",
+    "typical_lexicon": [
+      "ashamed",
+      "guilty",
+      "regret",
+      "remorse"
+    ],
+    "song_title": "She Loves You",
+    "song_year": 1963,
+    "song_date": "04 Sep"
+  },
+  {
+    "node1": "yesterday",
+    "node2": "she",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "memory",
+      "nostalgia"
+    ],
+    "dominant_emotion": "wistfulness",
+    "symbolic_layer": "timelessness",
+    "typical_lexicon": [
+      "memories",
+      "past",
+      "remembrance"
+    ],
+    "song_title": "She Loves You",
+    "song_year": 1963,
+    "song_date": "04 Sep"
+  },
+  {
+    "node1": "fair",
+    "node2": "you",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "justice",
+      "responsibility"
+    ],
+    "dominant_emotion": "equanimity",
+    "symbolic_layer": "accountability",
+    "typical_lexicon": [
+      "righteousness",
+      "morality",
+      "ethics"
+    ],
+    "song_title": "She Loves You",
+    "song_year": 1963,
+    "song_date": "04 Sep"
+  },
+  {
+    "node1": "glad",
+    "node2": "love",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "joy",
+      "happiness"
+    ],
+    "dominant_emotion": "satisfaction",
+    "symbolic_layer": "harmony",
+    "typical_lexicon": [
+      "happy",
+      "ecstatic",
+      "elation"
+    ],
+    "song_title": "She Loves You",
+    "song_year": 1963,
+    "song_date": "04 Sep"
+  },
+  {
+    "node1": "something",
+    "node2": "hand",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "love",
+      "affection",
+      "desire"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "intimacy",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "touch",
+      "happiness"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "hand",
+    "node2": "man",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "romance",
+      "courtship",
+      "relationship"
+    ],
+    "dominant_emotion": "sincere",
+    "symbolic_layer": "commitment",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "true",
+      "faith"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "touch",
+    "node2": "happy",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "pleasure",
+      "contentment",
+      "joy"
+    ],
+    "dominant_emotion": "happiness",
+    "symbolic_layer": "sensuality",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "touch",
+      "delight"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "inside",
+    "node2": "happy",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "emotions",
+      "inner world",
+      "soul"
+    ],
+    "dominant_emotion": "happiness",
+    "symbolic_layer": "spirituality",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "soul",
+      "peace"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "love",
+    "node2": "hand",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "romance",
+      "courtship",
+      "relationship"
+    ],
+    "dominant_emotion": "affectionate",
+    "symbolic_layer": "attachment",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "true",
+      "faith"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "hide",
+    "node2": "love",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "passion",
+      "intensity",
+      "desire"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "inhibition",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "touch",
+      "happiness"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "something",
+    "node2": "hand",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "romance",
+      "courtship",
+      "relationship"
+    ],
+    "dominant_emotion": "affectionate",
+    "symbolic_layer": "intimacy",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "true",
+      "faith"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "man",
+    "node2": "hand",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "romance",
+      "courtship",
+      "relationship"
+    ],
+    "dominant_emotion": "sincere",
+    "symbolic_layer": "commitment",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "true",
+      "faith"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "hand",
+    "node2": "touch",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "romance",
+      "courtship",
+      "relationship"
+    ],
+    "dominant_emotion": "affectionate",
+    "symbolic_layer": "intimacy",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "touch",
+      "happiness"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "something",
+    "node2": "inside",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "emotions",
+      "inner world",
+      "soul"
+    ],
+    "dominant_emotion": "happiness",
+    "symbolic_layer": "spirituality",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "soul",
+      "peace"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "touch",
+    "node2": "hand",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "romance",
+      "courtship",
+      "relationship"
+    ],
+    "dominant_emotion": "affectionate",
+    "symbolic_layer": "intimacy",
+    "typical_lexicon": [
+      "love",
+      "feelings",
+      "heart",
+      "touch",
+      "happiness"
+    ],
+    "song_title": "I Want to Hold Your Hand",
+    "song_year": 1963,
+    "song_date": "11 Dec"
+  },
+  {
+    "node1": "money",
+    "node2": "love",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "materialism",
+      "value",
+      "attachment"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "the limitations of material wealth in securing love",
+    "typical_lexicon": [
+      "can't buy",
+      "diamond ring",
+      "feeling alright",
+      "give you"
+    ],
+    "song_title": "Can't Buy Me Love",
+    "song_year": 1964,
+    "song_date": "01 Apr"
+  },
+  {
+    "node1": "diamond ring",
+    "node2": "love",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "symbolic value",
+      "materiality"
+    ],
+    "dominant_emotion": "romanticism",
+    "symbolic_layer": "the idea that material possessions can symbolize and represent love",
+    "typical_lexicon": [
+      "buy you a ring",
+      "makes you feel alright"
+    ],
+    "song_title": "Can't Buy Me Love",
+    "song_year": 1964,
+    "song_date": "01 Apr"
+  },
+  {
+    "node1": "love",
+    "node2": "satisfaction",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "desire",
+      "need"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "the idea that love is a fundamental human need",
+    "typical_lexicon": [
+      "say you don't need no ring"
+    ],
+    "song_title": "Can't Buy Me Love",
+    "song_year": 1964,
+    "song_date": "01 Apr"
+  },
+  {
+    "node1": "kind of things",
+    "node2": "money can't buy me",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "value",
+      "materialism"
+    ],
+    "dominant_emotion": "skepticism",
+    "symbolic_layer": "the idea that there are some values and experiences that money cannot purchase",
+    "typical_lexicon": [
+      "just can't buy me"
+    ],
+    "song_title": "Can't Buy Me Love",
+    "song_year": 1964,
+    "song_date": "01 Apr"
+  },
+  {
+    "node1": "can't buy",
+    "node2": "me love",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "refusal",
+      "attachment"
+    ],
+    "dominant_emotion": "assertiveness",
+    "symbolic_layer": "the speaker's refusal to accept material value as a means of securing love",
+    "typical_lexicon": [
+      "buy you a ring"
+    ],
+    "song_title": "Can't Buy Me Love",
+    "song_year": 1964,
+    "song_date": "01 Apr"
+  },
+  {
+    "node1": "sweet",
+    "node2": "nice",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "girl",
+      "perfection",
+      "attraction",
+      "impression"
+    ],
+    "dominant_emotion": "admiration",
+    "symbolic_layer": "beauty and charm",
+    "typical_lexicon": [
+      "beautiful",
+      "lovely",
+      "attractive",
+      "appealing",
+      "pleasant",
+      "charming"
+    ],
+    "song_title": "Ain't She Sweet",
+    "song_year": 1964,
+    "song_date": "17 Jun"
+  },
+  {
+    "node1": "sweet",
+    "node2": "perfection",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "beauty",
+      "attraction",
+      "impression",
+      "girl"
+    ],
+    "dominant_emotion": "admiration",
+    "symbolic_layer": "transcendence of physical beauty to an ideal state",
+    "typical_lexicon": [
+      "perfect",
+      "beautiful",
+      "lovely",
+      "attractive",
+      "appealing",
+      "pleasant"
+    ],
+    "song_title": "Ain't She Sweet",
+    "song_year": 1964,
+    "song_date": "17 Jun"
+  },
+  {
+    "node1": "street",
+    "node2": "direction",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "sightseeing",
+      "gazing",
+      "attraction"
+    ],
+    "dominant_emotion": "curiosity",
+    "symbolic_layer": "public space and movement through it",
+    "typical_lexicon": [
+      "walk",
+      "see",
+      "look",
+      "gaze",
+      "stare"
+    ],
+    "song_title": "Ain't She Sweet",
+    "song_year": 1964,
+    "song_date": "17 Jun"
+  },
+  {
+    "node1": "me oh my",
+    "node2": "perfection",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "shock",
+      "surprise",
+      "attraction"
+    ],
+    "dominant_emotion": "amusement",
+    "symbolic_layer": "uncontrollable expression of surprise and admiration",
+    "typical_lexicon": [
+      "wow",
+      "impressed",
+      "delighted"
+    ],
+    "song_title": "Ain't She Sweet",
+    "song_year": 1964,
+    "song_date": "17 Jun"
+  },
+  {
+    "node1": "ask you very confidentially",
+    "node2": "sweet/nice/perfection",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "attraction",
+      "impression",
+      "girl"
+    ],
+    "dominant_emotion": "admiration",
+    "symbolic_layer": "social validation and agreement with the speaker's sentiment",
+    "typical_lexicon": [
+      "agree",
+      "confirm",
+      "validate"
+    ],
+    "song_title": "Ain't She Sweet",
+    "song_year": 1964,
+    "song_date": "17 Jun"
+  },
+  {
+    "node1": "kind of neat",
+    "node2": "sweet/perfection",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "attraction",
+      "impression"
+    ],
+    "dominant_emotion": "amusement",
+    "symbolic_layer": "positive evaluation and approval of what is being described",
+    "typical_lexicon": [
+      "agree",
+      "confirm",
+      "validate"
+    ],
+    "song_title": "Ain't She Sweet",
+    "song_year": 1964,
+    "song_date": "17 Jun"
+  },
+  {
+    "node1": "hard",
+    "node2": "night",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "work",
+      "exhaustion",
+      "relief"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "transience",
+    "typical_lexicon": [
+      "work",
+      "exhaustion",
+      "relief",
+      "tiredness",
+      "longing"
+    ],
+    "song_title": "A Hard Day's Night",
+    "song_year": 1964,
+    "song_date": "22 Jul"
+  },
+  {
+    "node1": "home",
+    "node2": "you",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "love",
+      "intimacy",
+      "comfort"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "security",
+    "typical_lexicon": [
+      "love",
+      "intimacy",
+      "comfort",
+      "security",
+      "trust"
+    ],
+    "song_title": "A Hard Day's Night",
+    "song_year": 1964,
+    "song_date": "22 Jul"
+  },
+  {
+    "node1": "money",
+    "node2": "everything",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "materialism",
+      "love",
+      "expectations"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "exchange",
+    "typical_lexicon": [
+      "love",
+      "intimacy",
+      "comfort",
+      "security",
+      "materialism"
+    ],
+    "song_title": "A Hard Day's Night",
+    "song_year": 1964,
+    "song_date": "22 Jul"
+  },
+  {
+    "node1": "moan",
+    "node2": "alone",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "pain",
+      "longing",
+      "connection"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "separation",
+    "typical_lexicon": [
+      "pain",
+      "longing",
+      "connection",
+      "separation",
+      "isolation"
+    ],
+    "song_title": "A Hard Day's Night",
+    "song_year": 1964,
+    "song_date": "22 Jul"
+  },
+  {
+    "node1": "hold",
+    "node2": "tight",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "love",
+      "intimacy",
+      "attachment"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "connection",
+    "typical_lexicon": [
+      "love",
+      "intimacy",
+      "comfort",
+      "security",
+      "trust"
+    ],
+    "song_title": "A Hard Day's Night",
+    "song_year": 1964,
+    "song_date": "22 Jul"
+  },
+  {
+    "node1": "right",
+    "node2": "everything",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "balance",
+      "harmony",
+      "happiness"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "stability",
+    "typical_lexicon": [
+      "love",
+      "intimacy",
+      "comfort",
+      "security",
+      "trust"
+    ],
+    "song_title": "A Hard Day's Night",
+    "song_year": 1964,
+    "song_date": "22 Jul"
+  },
+  {
+    "node1": "hard day's night",
+    "node2": "working like a dog",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "work",
+      "exhaustion",
+      "relief"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "transience",
+    "typical_lexicon": [
+      "work",
+      "exhaustion",
+      "relief",
+      "tiredness",
+      "longing"
+    ],
+    "song_title": "A Hard Day's Night",
+    "song_year": 1964,
+    "song_date": "22 Jul"
+  },
+  {
+    "node1": "sleeping like a log",
+    "node2": "hard day's night",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "fatigue",
+      "rejuvenation"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "rest",
+    "typical_lexicon": [
+      "fatigue",
+      "rejuvenation",
+      "relaxation",
+      "sleep",
+      "dream"
+    ],
+    "song_title": "A Hard Day's Night",
+    "song_year": 1964,
+    "song_date": "22 Jul"
+  },
+  {
+    "node1": "everything seems to be right",
+    "node2": "when I'm home",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "balance",
+      "harmony",
+      "happiness"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "stability",
+    "typical_lexicon": [
+      "love",
+      "intimacy",
+      "comfort",
+      "security",
+      "trust"
+    ],
+    "song_title": "A Hard Day's Night",
+    "song_year": 1964,
+    "song_date": "22 Jul"
+  },
+  {
+    "node1": "you know I feel alright",
+    "node2": "when I get you alone",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "connection",
+      "affection"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "appreciation",
+    "typical_lexicon": [
+      "love",
+      "intimacy",
+      "comfort",
+      "security",
+      "trust"
+    ],
+    "song_title": "A Hard Day's Night",
+    "song_year": 1964,
+    "song_date": "22 Jul"
+  },
+  {
+    "node1": "baby",
+    "node2": "good",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "love",
+      "relationship"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "nurturing",
+    "typical_lexicon": [
+      "happy",
+      "fine",
+      "glad"
+    ],
+    "song_title": "I Feel Fine",
+    "song_year": 1964,
+    "song_date": "09 Dec"
+  },
+  {
+    "node1": "baby",
+    "node2": "mine",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "possession",
+      "ownership"
+    ],
+    "dominant_emotion": "affection",
+    "symbolic_layer": "attachment",
+    "typical_lexicon": [
+      "love",
+      "fine",
+      "glad"
+    ],
+    "song_title": "I Feel Fine",
+    "song_year": 1964,
+    "song_date": "09 Dec"
+  },
+  {
+    "node1": "tells",
+    "node2": "so",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "communication",
+      "assertion"
+    ],
+    "dominant_emotion": "trust",
+    "symbolic_layer": "certainty",
+    "typical_lexicon": [
+      "baby",
+      "mine"
+    ],
+    "song_title": "I Feel Fine",
+    "song_year": 1964,
+    "song_date": "09 Dec"
+  },
+  {
+    "node1": "glad",
+    "node2": "world",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "sharing",
+      "exuberance"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "globality",
+    "typical_lexicon": [
+      "love",
+      "fine"
+    ],
+    "song_title": "I Feel Fine",
+    "song_year": 1964,
+    "song_date": "09 Dec"
+  },
+  {
+    "node1": "diamond",
+    "node2": "rings",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "luxury",
+      "materialism"
+    ],
+    "dominant_emotion": "indifference",
+    "symbolic_layer": "extravagance",
+    "typical_lexicon": [
+      "baby",
+      "mine"
+    ],
+    "song_title": "I Feel Fine",
+    "song_year": 1964,
+    "song_date": "09 Dec"
+  },
+  {
+    "node1": "feel",
+    "node2": "fine",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "well-being",
+      "happiness"
+    ],
+    "dominant_emotion": "satisfaction",
+    "symbolic_layer": "contentment",
+    "typical_lexicon": [
+      "baby",
+      "love"
+    ],
+    "song_title": "I Feel Fine",
+    "song_year": 1964,
+    "song_date": "09 Dec"
+  },
+  {
+    "node1": "sad",
+    "node2": "today",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "loss",
+      "heartbreak",
+      "departure"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "imminent loss and separation",
+    "typical_lexicon": [
+      "think",
+      "girl",
+      "mad",
+      "ride",
+      "care"
+    ],
+    "song_title": "Ticket To Ride",
+    "song_year": 1965,
+    "song_date": "21 Apr"
+  },
+  {
+    "node1": "ticket to ride",
+    "node2": "don't care",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "freedom",
+      "autonomy",
+      "departure"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "escape and liberation",
+    "typical_lexicon": [
+      "ride",
+      "care",
+      "girl",
+      "mad",
+      "think"
+    ],
+    "song_title": "Ticket To Ride",
+    "song_year": 1965,
+    "song_date": "21 Apr"
+  },
+  {
+    "node1": "live with me",
+    "node2": "bringing her down",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "relationship",
+      "intimacy",
+      "estrangement"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "unfulfilled expectations and love",
+    "typical_lexicon": [
+      "me",
+      "live",
+      "down",
+      "girl",
+      "mad"
+    ],
+    "song_title": "Ticket To Ride",
+    "song_year": 1965,
+    "song_date": "21 Apr"
+  },
+  {
+    "node1": "think twice",
+    "node2": "do right by me",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "choice",
+      "responsibility",
+      "commitment"
+    ],
+    "dominant_emotion": "guilt",
+    "symbolic_layer": "second chances and accountability",
+    "typical_lexicon": [
+      "right",
+      "me",
+      "twice",
+      "think",
+      "do"
+    ],
+    "song_title": "Ticket To Ride",
+    "song_year": 1965,
+    "song_date": "21 Apr"
+  },
+  {
+    "node1": "high",
+    "node2": "get to saying goodbye",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "transcendence",
+      "escape",
+      "departure"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "elevated perspectives and detachment",
+    "typical_lexicon": [
+      "high",
+      "goodbye",
+      "say",
+      "get",
+      "ride"
+    ],
+    "song_title": "Ticket To Ride",
+    "song_year": 1965,
+    "song_date": "21 Apr"
+  },
+  {
+    "node1": "girl that's driving me mad",
+    "node2": "going away",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "obsession",
+      "attachment",
+      "departure"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "intense emotions and separation",
+    "typical_lexicon": [
+      "girl",
+      "mad",
+      "me",
+      "drive",
+      "away"
+    ],
+    "song_title": "Ticket To Ride",
+    "song_year": 1965,
+    "song_date": "21 Apr"
+  },
+  {
+    "node1": "my baby don't care",
+    "node2": "care",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "indifference",
+      "detachment",
+      "love"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "unrequited love and apathy",
+    "typical_lexicon": [
+      "baby",
+      "my",
+      "care",
+      "don't",
+      "me"
+    ],
+    "song_title": "Ticket To Ride",
+    "song_year": 1965,
+    "song_date": "21 Apr"
+  },
+  {
+    "node1": "somebody",
+    "node2": "help",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "need",
+      "support",
+      "assistance"
+    ],
+    "dominant_emotion": "desperation",
+    "symbolic_layer": "dependence on others",
+    "typical_lexicon": [
+      "me",
+      "myself",
+      "I'm feeling down",
+      "please help me"
+    ],
+    "song_title": "Help!",
+    "song_year": 1965,
+    "song_date": "04 Aug"
+  },
+  {
+    "node1": "you know I need someone",
+    "node2": "anybody's help in any way",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "help",
+      "dependence",
+      "need"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "contrasting idealized vs. realistic expectations",
+    "typical_lexicon": [
+      "independent",
+      "alone",
+      "self-assured"
+    ],
+    "song_title": "Help!",
+    "song_year": 1965,
+    "song_date": "04 Aug"
+  },
+  {
+    "node1": "changed my mind",
+    "node2": "opened up the doors",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "growth",
+      "transformation",
+      "change"
+    ],
+    "dominant_emotion": "hopefulness",
+    "symbolic_layer": "opening oneself to new experiences and perspectives",
+    "typical_lexicon": [
+      "new",
+      "experience",
+      "opportunity"
+    ],
+    "song_title": "Help!",
+    "song_year": 1965,
+    "song_date": "04 Aug"
+  },
+  {
+    "node1": "feeling down",
+    "node2": "appreciate you being 'round",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "support",
+      "comfort",
+      "companionship"
+    ],
+    "dominant_emotion": "gratitude",
+    "symbolic_layer": "acknowledging the value of human connection",
+    "typical_lexicon": [
+      "love",
+      "care",
+      "concern"
+    ],
+    "song_title": "Help!",
+    "song_year": 1965,
+    "song_date": "04 Aug"
+  },
+  {
+    "node1": "my life has changed in oh so many ways",
+    "node2": "independence seems to vanish in the haze",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "change",
+      "loss of control",
+      "uncertainty"
+    ],
+    "dominant_emotion": "anxiety",
+    "symbolic_layer": "disintegration of personal identity and autonomy",
+    "typical_lexicon": [
+      "haze",
+      "cloudy",
+      "confusion"
+    ],
+    "song_title": "Help!",
+    "song_year": 1965,
+    "song_date": "04 Aug"
+  },
+  {
+    "node1": "need you like I've never done before",
+    "node2": "insecure",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "vulnerability",
+      "dependence",
+      "fear"
+    ],
+    "dominant_emotion": "desperation",
+    "symbolic_layer": "acknowledging emotional weakness and seeking support",
+    "typical_lexicon": [
+      "weak",
+      "fragile",
+      "helpless"
+    ],
+    "song_title": "Help!",
+    "song_year": 1965,
+    "song_date": "04 Aug"
+  },
+  {
+    "node1": "you know I need someone",
+    "node2": "anybody's help in any way",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "need",
+      "dependence",
+      "support"
+    ],
+    "dominant_emotion": "desperation",
+    "symbolic_layer": "contrasting idealized vs. realistic expectations",
+    "typical_lexicon": [
+      "independent",
+      "alone",
+      "self-assured"
+    ],
+    "song_title": "Help!",
+    "song_year": 1965,
+    "song_date": "04 Aug"
+  },
+  {
+    "node1": "feeling down",
+    "node2": "appreciate you being 'round",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "support",
+      "comfort",
+      "companionship"
+    ],
+    "dominant_emotion": "gratitude",
+    "symbolic_layer": "acknowledging the value of human connection",
+    "typical_lexicon": [
+      "love",
+      "care",
+      "concern"
+    ],
+    "song_title": "Help!",
+    "song_year": 1965,
+    "song_date": "04 Aug"
+  },
+  {
+    "node1": "my life has changed in oh so many ways",
+    "node2": "independence seems to vanish in the haze",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "change",
+      "loss of control",
+      "uncertainty"
+    ],
+    "dominant_emotion": "anxiety",
+    "symbolic_layer": "disintegration of personal identity and autonomy",
+    "typical_lexicon": [
+      "haze",
+      "cloudy",
+      "confusion"
+    ],
+    "song_title": "Help!",
+    "song_year": 1965,
+    "song_date": "04 Aug"
+  },
+  {
+    "node1": "need you like I've never done before",
+    "node2": "insecure",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "vulnerability",
+      "dependence",
+      "fear"
+    ],
+    "dominant_emotion": "desperation",
+    "symbolic_layer": "acknowledging emotional weakness and seeking support",
+    "typical_lexicon": [
+      "weak",
+      "fragile",
+      "helpless"
+    ],
+    "song_title": "Help!",
+    "song_year": 1965,
+    "song_date": "04 Aug"
+  },
+  {
+    "node1": "easy way out",
+    "node2": "day tripper",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "taking the easy way",
+      "she was a day tripper"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "escape, avoidance",
+    "typical_lexicon": [
+      "reason",
+      "way out",
+      "took me so long"
+    ],
+    "song_title": "Day Tripper/We Can Work It Out",
+    "song_year": 1965,
+    "song_date": "15 Dec"
+  },
+  {
+    "node1": "big teaser",
+    "node2": "day tripper",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "she's a big teaser",
+      "one way ticket"
+    ],
+    "dominant_emotion": "frustration",
+    "symbolic_layer": "disappointment, unfulfilled promise",
+    "typical_lexicon": [
+      "half the way there",
+      "one night stands"
+    ],
+    "song_title": "Day Tripper/We Can Work It Out",
+    "song_year": 1965,
+    "song_date": "15 Dec"
+  },
+  {
+    "node1": "pleaser",
+    "node2": "day tripper",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "tried to please her",
+      "only played one night"
+    ],
+    "dominant_emotion": "disappointment",
+    "symbolic_layer": "unrequited love, self-deception",
+    "typical_lexicon": [
+      "played one night stands",
+      "Sunday driver"
+    ],
+    "song_title": "Day Tripper/We Can Work It Out",
+    "song_year": 1965,
+    "song_date": "15 Dec"
+  },
+  {
+    "node1": "day tripper",
+    "node2": "reason",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "taking the easy way out",
+      "got a good reason"
+    ],
+    "dominant_emotion": "self-deception",
+    "symbolic_layer": "escape, avoidance, self-delusion",
+    "typical_lexicon": [
+      "long to find out",
+      "one way ticket"
+    ],
+    "song_title": "Day Tripper/We Can Work It Out",
+    "song_year": 1965,
+    "song_date": "15 Dec"
+  },
+  {
+    "node1": "see",
+    "node2": "way",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "love",
+      "relationship",
+      "communication",
+      "understanding",
+      "perspective"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "seeking mutual understanding and acceptance in love",
+    "typical_lexicon": [
+      "time",
+      "crime",
+      "risk",
+      "wrong",
+      "apart"
+    ],
+    "song_title": "We Can Work It Out",
+    "song_year": 1965,
+    "song_date": "15 Dec"
+  },
+  {
+    "node1": "work it out",
+    "node2": "get it straight",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "problem-solving",
+      "conflict resolution",
+      "relationship management",
+      "communication skills",
+      "emotional intelligence"
+    ],
+    "dominant_emotion": "sincerity",
+    "symbolic_layer": "transforming conflict into harmonious coexistence through effective communication and understanding",
+    "typical_lexicon": [
+      "love",
+      "time",
+      "crime",
+      "risk",
+      "wrong"
+    ],
+    "song_title": "We Can Work It Out",
+    "song_year": 1965,
+    "song_date": "15 Dec"
+  },
+  {
+    "node1": "life is very short",
+    "node2": "no time for fussing",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "temporality",
+      "mortality",
+      "prioritization",
+      "importance of relationships",
+      "making the most of time"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "acknowledging the fleeting nature of life and prioritizing what truly matters in love and relationships",
+    "typical_lexicon": [
+      "crime",
+      "risk",
+      "wrong",
+      "apart",
+      "falling"
+    ],
+    "song_title": "We Can Work It Out",
+    "song_year": 1965,
+    "song_date": "15 Dec"
+  },
+  {
+    "node1": "think of what you're saying",
+    "node2": "think of what I'm saying",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "communication",
+      "understanding",
+      "empathy",
+      "perspective-taking",
+      "active listening"
+    ],
+    "dominant_emotion": "sincerity",
+    "symbolic_layer": "the importance of considering and understanding each other's perspectives in love and relationships",
+    "typical_lexicon": [
+      "way",
+      "wrong",
+      "apart",
+      "falling",
+      "crime"
+    ],
+    "song_title": "We Can Work It Out",
+    "song_year": 1965,
+    "song_date": "15 Dec"
+  },
+  {
+    "node1": "only time will tell",
+    "node2": "right or wrong",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "uncertainty",
+      "trust",
+      "faith",
+      "patience",
+      "perseverance"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "acknowledging the uncertainty of life and relationships, and the importance of having faith in one's partner and oneself",
+    "typical_lexicon": [
+      "way",
+      "wrong",
+      "apart",
+      "falling",
+      "crime"
+    ],
+    "song_title": "We Can Work It Out",
+    "song_year": 1965,
+    "song_date": "15 Dec"
+  },
+  {
+    "node1": "there's a chance that we might fall apart",
+    "node2": "before too long",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "relationship dynamics",
+      "conflict",
+      "separation",
+      "divorce",
+      "uncertainty"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "acknowledging the potential for relationships to fail and the importance of being prepared for this possibility",
+    "typical_lexicon": [
+      "time",
+      "crime",
+      "risk",
+      "wrong",
+      "apart"
+    ],
+    "song_title": "We Can Work It Out",
+    "song_year": 1965,
+    "song_date": "15 Dec"
+  },
+  {
+    "node1": "book",
+    "node2": "job",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "writing",
+      "career",
+      "aspirations"
+    ],
+    "dominant_emotion": "desire",
+    "symbolic_layer": "creative fulfillment",
+    "typical_lexicon": [
+      "write",
+      "novel",
+      "book",
+      "job",
+      "careers"
+    ],
+    "song_title": "Paperback Writer",
+    "song_year": 1966,
+    "song_date": "22 Jun"
+  },
+  {
+    "node1": "Lear",
+    "node2": "writing",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "literary",
+      "influence",
+      "inspiration"
+    ],
+    "dominant_emotion": "admiration",
+    "symbolic_layer": "cultural significance",
+    "typical_lexicon": [
+      "novel",
+      "book",
+      "write",
+      "author",
+      "writing"
+    ],
+    "song_title": "Paperback Writer",
+    "song_year": 1966,
+    "song_date": "22 Jun"
+  },
+  {
+    "node1": "Daily Mail",
+    "node2": "job",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "employment",
+      "stability",
+      "security"
+    ],
+    "dominant_emotion": "practicality",
+    "symbolic_layer": "material comfort",
+    "typical_lexicon": [
+      "job",
+      "career",
+      "work",
+      "money",
+      "stable"
+    ],
+    "song_title": "Paperback Writer",
+    "song_year": 1966,
+    "song_date": "22 Jun"
+  },
+  {
+    "node1": "wife",
+    "node2": "understand",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "relationships",
+      "communication"
+    ],
+    "dominant_emotion": "frustration",
+    "symbolic_layer": "emotional connection",
+    "typical_lexicon": [
+      "love",
+      "family",
+      "marriage",
+      "understand",
+      "relate"
+    ],
+    "song_title": "Paperback Writer",
+    "song_year": 1966,
+    "song_date": "22 Jun"
+  },
+  {
+    "node1": "pages",
+    "node2": "writing",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "creativity",
+      "productivity"
+    ],
+    "dominant_emotion": "eagerness",
+    "symbolic_layer": "artistic output",
+    "typical_lexicon": [
+      "write",
+      "novel",
+      "book",
+      "pages",
+      "create"
+    ],
+    "song_title": "Paperback Writer",
+    "song_year": 1966,
+    "song_date": "22 Jun"
+  },
+  {
+    "node1": "rights",
+    "node2": "money",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "financial",
+      "rewards"
+    ],
+    "dominant_emotion": "hopefulness",
+    "symbolic_layer": "economic gain",
+    "typical_lexicon": [
+      "money",
+      "riches",
+      "wealth",
+      "income",
+      "success"
+    ],
+    "song_title": "Paperback Writer",
+    "song_year": 1966,
+    "song_date": "22 Jun"
+  },
+  {
+    "node1": "break",
+    "node2": "relief",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "rest",
+      "leisure"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "rejuvenation",
+    "typical_lexicon": [
+      "rest",
+      "relax",
+      "break",
+      "vacation",
+      "escape"
+    ],
+    "song_title": "Paperback Writer",
+    "song_year": 1966,
+    "song_date": "22 Jun"
+  },
+  {
+    "node1": "submarine",
+    "node2": "yellow",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "underwater world",
+      "utopia",
+      "freedom"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "transcendence",
+    "typical_lexicon": [
+      "sea of green",
+      "beneath the waves",
+      "life of ease"
+    ],
+    "song_title": "Yellow Submarine",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "sun",
+    "node2": "green sea",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "harmony",
+      "balance",
+      "peace"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "unity",
+    "typical_lexicon": [
+      "sea of green",
+      "life of ease",
+      "everyone of us"
+    ],
+    "song_title": "Yellow Submarine",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "submarine",
+    "node2": "band",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "music",
+      "community",
+      "togetherness"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "celebration",
+    "typical_lexicon": [
+      "play",
+      "next door",
+      "many more"
+    ],
+    "song_title": "Yellow Submarine",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "ease",
+    "node2": "need",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "contentment",
+      "happiness",
+      "fulfillment"
+    ],
+    "dominant_emotion": "satisfaction",
+    "symbolic_layer": "abundance",
+    "typical_lexicon": [
+      "sky of blue",
+      "sea of green",
+      "submarine"
+    ],
+    "song_title": "Yellow Submarine",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "speed",
+    "node2": "cable",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "urgency",
+      "expedition",
+      "adventure"
+    ],
+    "dominant_emotion": "excitement",
+    "symbolic_layer": "action",
+    "typical_lexicon": [
+      "full speed ahead",
+      "cut the cable"
+    ],
+    "song_title": "Yellow Submarine",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "captain",
+    "node2": "crew",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "leadership",
+      "authority",
+      "obedience"
+    ],
+    "dominant_emotion": "respect",
+    "symbolic_layer": "hierarchy",
+    "typical_lexicon": [
+      "aye-aye",
+      "sir"
+    ],
+    "song_title": "Yellow Submarine",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "lonely people",
+    "node2": "Eleanor Rigby",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "isolation",
+      "aloneness",
+      "disconnection"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "absence of human connection",
+    "typical_lexicon": [
+      "lonely",
+      "alone",
+      "isolated",
+      "forgotten"
+    ],
+    "song_title": "Eleanor Rigby",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "Eleanor Rigby",
+    "node2": "church",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "religion",
+      "community",
+      "sacrifice"
+    ],
+    "dominant_emotion": "resignation",
+    "symbolic_layer": "spiritual abandonment",
+    "typical_lexicon": [
+      "wedding",
+      "sermon",
+      "clergy"
+    ],
+    "song_title": "Eleanor Rigby",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "Eleanor Rigby",
+    "node2": "buried along with her name",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "erasure",
+      "oblivion",
+      "memory"
+    ],
+    "dominant_emotion": "despair",
+    "symbolic_layer": "loss of identity",
+    "typical_lexicon": [
+      "death",
+      "mortality",
+      "transience"
+    ],
+    "song_title": "Eleanor Rigby",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "Father McKenzie",
+    "node2": "writing the words of a sermon that no one will hear",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "futility",
+      "meaninglessness",
+      "emptiness"
+    ],
+    "dominant_emotion": "bitterness",
+    "symbolic_layer": "spiritual desolation",
+    "typical_lexicon": [
+      "sermon",
+      "preaching",
+      "audience"
+    ],
+    "song_title": "Eleanor Rigby",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "Father McKenzie",
+    "node2": "darning his socks in the night when there's nobody there",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "isolation",
+      "loneliness",
+      "solitude"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "absence of human interaction",
+    "typical_lexicon": [
+      "night",
+      "darkness",
+      "silence"
+    ],
+    "song_title": "Eleanor Rigby",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "lonely people",
+    "node2": "where do they all come from?",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "origin",
+      "cause",
+      "source"
+    ],
+    "dominant_emotion": "curiosity",
+    "symbolic_layer": "quest for meaning",
+    "typical_lexicon": [
+      "roots",
+      "ancestry",
+      "birth"
+    ],
+    "song_title": "Eleanor Rigby",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "lonely people",
+    "node2": "where do they all belong?",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "belonging",
+      "community",
+      "integration"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "search for connection",
+    "typical_lexicon": [
+      "home",
+      "family",
+      "society"
+    ],
+    "song_title": "Eleanor Rigby",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "Eleanor Rigby",
+    "node2": "died in the church and was buried along with her name",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "erasure",
+      "oblivion",
+      "memory"
+    ],
+    "dominant_emotion": "despair",
+    "symbolic_layer": "loss of identity",
+    "typical_lexicon": [
+      "death",
+      "mortality",
+      "transience"
+    ],
+    "song_title": "Eleanor Rigby",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "Father McKenzie",
+    "node2": "wiping the dirt from his hands as he walks from the grave",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "isolation",
+      "loneliness",
+      "solitude"
+    ],
+    "dominant_emotion": "resignation",
+    "symbolic_layer": "absence of human interaction",
+    "typical_lexicon": [
+      "gravesite",
+      "mournfulness",
+      "grief"
+    ],
+    "song_title": "Eleanor Rigby",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "lonely people",
+    "node2": "Ah, look at all the lonely people",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "isolation",
+      "aloneness",
+      "disconnection"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "absence of human connection",
+    "typical_lexicon": [
+      "lonely",
+      "alone",
+      "isolated"
+    ],
+    "song_title": "Eleanor Rigby",
+    "song_year": 1966,
+    "song_date": "17 Aug"
+  },
+  {
+    "node1": "barber",
+    "node2": "photographs",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "life",
+      "people",
+      "suburbia"
+    ],
+    "dominant_emotion": "curiosity",
+    "symbolic_layer": "recording moments of everyday life",
+    "typical_lexicon": [
+      "known",
+      "heads",
+      "strangers"
+    ],
+    "song_title": "Penny Lane",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "banker",
+    "node2": "motorcar",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "class",
+      "status",
+      "irony"
+    ],
+    "dominant_emotion": "humor",
+    "symbolic_layer": "critique of social class",
+    "typical_lexicon": [
+      "laughter",
+      "behind",
+      "mac"
+    ],
+    "song_title": "Penny Lane",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "Penny Lane",
+    "node2": "ears",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "memory",
+      "imagination",
+      "youth"
+    ],
+    "dominant_emotion": "nostalgia",
+    "symbolic_layer": "place as memory storage",
+    "typical_lexicon": [
+      "in my eyes",
+      "blue skies"
+    ],
+    "song_title": "Penny Lane",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "fireman",
+    "node2": "hourglass",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "work",
+      "time",
+      "duty"
+    ],
+    "dominant_emotion": "seriousness",
+    "symbolic_layer": "accountability in public service",
+    "typical_lexicon": [
+      "pocket",
+      "portrait"
+    ],
+    "song_title": "Penny Lane",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "Penny Lane",
+    "node2": "suburban skies",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "security",
+      "stability",
+      "familiarity"
+    ],
+    "dominant_emotion": "safety",
+    "symbolic_layer": "place as sanctuary",
+    "typical_lexicon": [
+      "sit",
+      "meanwhile"
+    ],
+    "song_title": "Penny Lane",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "pretty nurse",
+    "node2": "poppy tray",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "care",
+      "health",
+      "vulnerability"
+    ],
+    "dominant_emotion": "tenderness",
+    "symbolic_layer": "comforting presence in public space",
+    "typical_lexicon": [
+      "shelter",
+      "roundabout"
+    ],
+    "song_title": "Penny Lane",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "barber",
+    "node2": "customer",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "social interaction",
+      "service"
+    ],
+    "dominant_emotion": "friendliness",
+    "symbolic_layer": "human connection in everyday activities",
+    "typical_lexicon": [
+      "shaves",
+      "trim"
+    ],
+    "song_title": "Penny Lane",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "banker",
+    "node2": "waiting",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "waiting time",
+      "boredom"
+    ],
+    "dominant_emotion": "irrelevance",
+    "symbolic_layer": "futility of waiting for someone else's action",
+    "typical_lexicon": [
+      "sitting",
+      "trim"
+    ],
+    "song_title": "Penny Lane",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "fireman",
+    "node2": "rushing",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "emergency",
+      "response"
+    ],
+    "dominant_emotion": "urgency",
+    "symbolic_layer": "preparedness and action in public service",
+    "typical_lexicon": [
+      "pocket",
+      "portrait"
+    ],
+    "song_title": "Penny Lane",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "Penny Lane",
+    "node2": "suburban skies",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "security",
+      "stability",
+      "familiarity"
+    ],
+    "dominant_emotion": "safety",
+    "symbolic_layer": "place as sanctuary",
+    "typical_lexicon": [
+      "sit",
+      "meanwhile"
+    ],
+    "song_title": "Penny Lane",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "Strawberry Fields",
+    "node2": "Dream",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "illusion",
+      "reality"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "transcendence",
+    "typical_lexicon": [
+      "fields",
+      "imaginary",
+      "dreamworld",
+      "fantasy",
+      "unreality"
+    ],
+    "song_title": "Strawberry Fields Forever",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "Eyes closed",
+    "node2": "Misunderstanding",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "perception",
+      "reality"
+    ],
+    "dominant_emotion": "confusion",
+    "symbolic_layer": "isolation",
+    "typical_lexicon": [
+      "see",
+      "world",
+      "illusion",
+      "dreams",
+      "realism"
+    ],
+    "song_title": "Strawberry Fields Forever",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "Being someone",
+    "node2": "Easy living",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "identity",
+      "comfort"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "alienation",
+    "typical_lexicon": [
+      "person",
+      "life",
+      "freedom",
+      "society",
+      "expectations"
+    ],
+    "song_title": "Strawberry Fields Forever",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "Getting hung up",
+    "node2": "Nothing is real",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "certainty",
+      "reality"
+    ],
+    "dominant_emotion": "disorientation",
+    "symbolic_layer": "existentialism",
+    "typical_lexicon": [
+      "concerns",
+      "doubts",
+      "illusion",
+      "unreal",
+      "world"
+    ],
+    "song_title": "Strawberry Fields Forever",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "Tuning in",
+    "node2": "It's all right",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "connection",
+      "acceptance"
+    ],
+    "dominant_emotion": "hope",
+    "symbolic_layer": "harmony",
+    "typical_lexicon": [
+      "understand",
+      "awareness",
+      "inner",
+      "outer",
+      "balance"
+    ],
+    "song_title": "Strawberry Fields Forever",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "Dream",
+    "node2": "Disagreement",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "certainty",
+      "reality"
+    ],
+    "dominant_emotion": "disorientation",
+    "symbolic_layer": "existentialism",
+    "typical_lexicon": [
+      "beliefs",
+      "doubts",
+      "illusion",
+      "unreal",
+      "world"
+    ],
+    "song_title": "Strawberry Fields Forever",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "Strawberry Fields forever",
+    "node2": "Nothing is real",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "certainty",
+      "reality"
+    ],
+    "dominant_emotion": "disorientation",
+    "symbolic_layer": "existentialism",
+    "typical_lexicon": [
+      "concerns",
+      "doubts",
+      "illusion",
+      "unreal",
+      "world"
+    ],
+    "song_title": "Strawberry Fields Forever",
+    "song_year": 1967,
+    "song_date": "01 Mar"
+  },
+  {
+    "node1": "love",
+    "node2": "nothing",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "universal love",
+      "acceptance"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "universal connection",
+    "typical_lexicon": [
+      "all you need",
+      "is love"
+    ],
+    "song_title": "All You Need Is Love",
+    "song_year": 1967,
+    "song_date": "18 Jul"
+  },
+  {
+    "node1": "love",
+    "node2": "game",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "social interactions"
+    ],
+    "dominant_emotion": "freedom",
+    "symbolic_layer": "playful connection",
+    "typical_lexicon": [
+      "easy",
+      "learn how to play"
+    ],
+    "song_title": "All You Need Is Love",
+    "song_year": 1967,
+    "song_date": "18 Jul"
+  },
+  {
+    "node1": "love",
+    "node2": "you",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "personal identity"
+    ],
+    "dominant_emotion": "self-acceptance",
+    "symbolic_layer": "inner connection",
+    "typical_lexicon": [
+      "be you in time",
+      "learn how to be"
+    ],
+    "song_title": "All You Need Is Love",
+    "song_year": 1967,
+    "song_date": "18 Jul"
+  },
+  {
+    "node1": "love",
+    "node2": "easy",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "social dynamics"
+    ],
+    "dominant_emotion": "relief",
+    "symbolic_layer": "simple solution",
+    "typical_lexicon": [
+      "nothing you can do",
+      "it's easy"
+    ],
+    "song_title": "All You Need Is Love",
+    "song_year": 1967,
+    "song_date": "18 Jul"
+  },
+  {
+    "node1": "love",
+    "node2": "all you need is",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "universal love"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "central message",
+    "typical_lexicon": [
+      "is love",
+      "love is all"
+    ],
+    "song_title": "All You Need Is Love",
+    "song_year": 1967,
+    "song_date": "18 Jul"
+  },
+  {
+    "node1": "yesterday",
+    "node2": "love is all you need",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "timeless love"
+    ],
+    "dominant_emotion": "nostalgia",
+    "symbolic_layer": "enduring connection",
+    "typical_lexicon": [
+      "she loves you"
+    ],
+    "song_title": "All You Need Is Love",
+    "song_year": 1967,
+    "song_date": "18 Jul"
+  },
+  {
+    "node1": "she loves you",
+    "node2": "love is all you need",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "social love"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "mutual connection",
+    "typical_lexicon": [
+      "yeah yeah yeah"
+    ],
+    "song_title": "All You Need Is Love",
+    "song_year": 1967,
+    "song_date": "18 Jul"
+  },
+  {
+    "node1": "you",
+    "node2": "I",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "contrasting perspectives",
+      "dialogue"
+    ],
+    "dominant_emotion": "conflict",
+    "symbolic_layer": "duality of human relationships",
+    "typical_lexicon": [
+      "yes",
+      "no",
+      "goodbye",
+      "hello"
+    ],
+    "song_title": "Hello Goodbye",
+    "song_year": 1967,
+    "song_date": "05 Dec"
+  },
+  {
+    "node1": "say goodbye",
+    "node2": "I say hello",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "conflict resolution",
+      "dialogue"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "yearning for connection",
+    "typical_lexicon": [
+      "hello",
+      "goodbye",
+      "yes",
+      "no"
+    ],
+    "song_title": "Hello Goodbye",
+    "song_year": 1967,
+    "song_date": "05 Dec"
+  },
+  {
+    "node1": "why you say goodbye",
+    "node2": "I don't know",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "mystery of relationships",
+      "dialogue"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "elusiveness of human understanding",
+    "typical_lexicon": [
+      "goodbye",
+      "hello",
+      "yes",
+      "no"
+    ],
+    "song_title": "Hello Goodbye",
+    "song_year": 1967,
+    "song_date": "05 Dec"
+  },
+  {
+    "node1": "hela heba",
+    "node2": "cha cha cha",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "carefree abandon",
+      "jubilation"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "release from constraint",
+    "typical_lexicon": [
+      "hello",
+      "goodbye",
+      "yes",
+      "no"
+    ],
+    "song_title": "Hello Goodbye",
+    "song_year": 1967,
+    "song_date": "05 Dec"
+  },
+  {
+    "node1": "say yes",
+    "node2": "I say no",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "contrasting perspectives",
+      "dialogue"
+    ],
+    "dominant_emotion": "conflict",
+    "symbolic_layer": "ambiguity of human communication",
+    "typical_lexicon": [
+      "yes",
+      "no",
+      "goodbye",
+      "hello"
+    ],
+    "song_title": "Hello Goodbye",
+    "song_year": 1967,
+    "song_date": "05 Dec"
+  },
+  {
+    "node1": "stop",
+    "node2": "go go go",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "urge for freedom",
+      "dialogue"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "yearning for release",
+    "typical_lexicon": [
+      "goodbye",
+      "hello",
+      "yes",
+      "no"
+    ],
+    "song_title": "Hello Goodbye",
+    "song_year": 1967,
+    "song_date": "05 Dec"
+  },
+  {
+    "node1": "mystery",
+    "node2": "tour",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "journey",
+      "adventure",
+      "travel"
+    ],
+    "dominant_emotion": "excitement",
+    "symbolic_layer": "invitation to experience something new and unknown",
+    "typical_lexicon": [
+      "magic",
+      "wonder",
+      "discovery",
+      "exploration",
+      "enchantment",
+      "mystery",
+      "tour",
+      "journey",
+      "adventure",
+      "travel",
+      "satisfaction"
+    ],
+    "song_title": "Magical Mystery Tour (EP)",
+    "song_year": 1967,
+    "song_date": "19 Dec"
+  },
+  {
+    "node1": "reservation",
+    "node2": "mystery tour",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "engagement",
+      "commitment"
+    ],
+    "dominant_emotion": "anticipation",
+    "symbolic_layer": "pledging one's attention and energy to the experience",
+    "typical_lexicon": [
+      "invitation",
+      "participation",
+      "satisfaction",
+      "guarantee",
+      "fulfillment"
+    ],
+    "song_title": "Magical Mystery Tour (EP)",
+    "song_year": 1967,
+    "song_date": "19 Dec"
+  },
+  {
+    "node1": "waiting",
+    "node2": "take away",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "abandonment",
+      "escape"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "yearning to be freed from the mundane and ordinary",
+    "typical_lexicon": [
+      "release",
+      "liberation",
+      "freedom",
+      "transcendence",
+      "exhilaration"
+    ],
+    "song_title": "Magical Mystery Tour (EP)",
+    "song_year": 1967,
+    "song_date": "19 Dec"
+  },
+  {
+    "node1": "mystery tour",
+    "node2": "death",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "loss",
+      "departure"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "acknowledging the impermanence of experiences and relationships",
+    "typical_lexicon": [
+      "goodbye",
+      "farewell",
+      "parting",
+      "separation",
+      "remembering"
+    ],
+    "song_title": "Magical Mystery Tour (EP)",
+    "song_year": 1967,
+    "song_date": "19 Dec"
+  },
+  {
+    "node1": "everything you need",
+    "node2": "mystery tour",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "provision",
+      "fulfillment"
+    ],
+    "dominant_emotion": "satisfaction",
+    "symbolic_layer": "guarantee of complete satisfaction and fulfillment",
+    "typical_lexicon": [
+      "satisfaction",
+      "guarantee",
+      "fulfillment",
+      "provision",
+      "comfort"
+    ],
+    "song_title": "Magical Mystery Tour (EP)",
+    "song_year": 1967,
+    "song_date": "19 Dec"
+  },
+  {
+    "node1": "Lady Madonna",
+    "node2": "children at your feet",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "motherhood",
+      "family",
+      "caregiving"
+    ],
+    "dominant_emotion": "love",
+    "symbolic_layer": "maternal love and care",
+    "typical_lexicon": [
+      "baby",
+      "breast",
+      "feed",
+      "rest"
+    ],
+    "song_title": "Lady Madonna",
+    "song_year": 1968,
+    "song_date": "26 Mar"
+  },
+  {
+    "node1": "Lady Madonna",
+    "node2": "wonder how you manage to make ends meet",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "struggle",
+      "survival",
+      "economic hardship"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "material struggle and financial insecurity",
+    "typical_lexicon": [
+      "money",
+      "rent",
+      "pay"
+    ],
+    "song_title": "Lady Madonna",
+    "song_year": 1968,
+    "song_date": "26 Mar"
+  },
+  {
+    "node1": "Friday night arrives without a suitcase",
+    "node2": "Sunday morning creeping like a nun",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "isolation",
+      "solitude"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "transience and impermanence",
+    "typical_lexicon": [
+      "suitcase",
+      "nun",
+      "run"
+    ],
+    "song_title": "Lady Madonna",
+    "song_year": 1968,
+    "song_date": "26 Mar"
+  },
+  {
+    "node1": "Monday's child has learned to tie his bootlace",
+    "node2": "see how they run",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "growth",
+      "maturation"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "childhood and development",
+    "typical_lexicon": [
+      "bootlace",
+      "run"
+    ],
+    "song_title": "Lady Madonna",
+    "song_year": 1968,
+    "song_date": "26 Mar"
+  },
+  {
+    "node1": "Lady Madonna, baby at your breast",
+    "node2": "wonders how you manage to feed the rest",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "nurturing",
+      "caregiving"
+    ],
+    "dominant_emotion": "love",
+    "symbolic_layer": "maternal care and responsibility",
+    "typical_lexicon": [
+      "baby",
+      "breast",
+      "rest"
+    ],
+    "song_title": "Lady Madonna",
+    "song_year": 1968,
+    "song_date": "26 Mar"
+  },
+  {
+    "node1": "Tuesday afternoon is never ending",
+    "node2": "Wednesday morning papers didn't come",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "time",
+      "persistence"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "duration and timelessness",
+    "typical_lexicon": [
+      "afternoon",
+      "papers"
+    ],
+    "song_title": "Lady Madonna",
+    "song_year": 1968,
+    "song_date": "26 Mar"
+  },
+  {
+    "node1": "Thursday night your stockings needed mending",
+    "node2": "see how they run",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "domesticity",
+      "everyday life"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "ordinary tasks and mundane routine",
+    "typical_lexicon": [
+      "stockings",
+      "mending"
+    ],
+    "song_title": "Lady Madonna",
+    "song_year": 1968,
+    "song_date": "26 Mar"
+  },
+  {
+    "node1": "Lady Madonna lying on the bed",
+    "node2": "listen to the music playing in your head",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "leisure",
+      "relaxation"
+    ],
+    "dominant_emotion": "serenity",
+    "symbolic_layer": "peaceful rest and mental repose",
+    "typical_lexicon": [
+      "bed",
+      "music",
+      "head"
+    ],
+    "song_title": "Lady Madonna",
+    "song_year": 1968,
+    "song_date": "26 Mar"
+  },
+  {
+    "node1": "Lady Madonna, children at your feet",
+    "node2": "wonder how you manage to make ends meet",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "motherhood",
+      "family",
+      "caregiving"
+    ],
+    "dominant_emotion": "love",
+    "symbolic_layer": "maternal love and care",
+    "typical_lexicon": [
+      "baby",
+      "breast",
+      "feed"
+    ],
+    "song_title": "Lady Madonna",
+    "song_year": 1968,
+    "song_date": "26 Mar"
+  },
+  {
+    "node1": "heart",
+    "node2": "under your skin",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "love",
+      "connection",
+      "fellow feeling"
+    ],
+    "dominant_emotion": "empathy",
+    "symbolic_layer": "opening up to others",
+    "typical_lexicon": [
+      "let her in",
+      "open heart",
+      "fear of rejection"
+    ],
+    "song_title": "Hey Jude",
+    "song_year": 1968,
+    "song_date": "10 Sep"
+  },
+  {
+    "node1": "make it better",
+    "node2": "take a sad song and make it better",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "hope",
+      "resilience",
+      "redemption"
+    ],
+    "dominant_emotion": "optimism",
+    "symbolic_layer": "transformation of pain into art",
+    "typical_lexicon": [
+      "better days",
+      "new beginning",
+      "moving forward"
+    ],
+    "song_title": "Hey Jude",
+    "song_year": 1968,
+    "song_date": "10 Sep"
+  },
+  {
+    "node1": "you were made to go out and get her",
+    "node2": "the minute you let her under your skin",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "freedom",
+      "self-discovery",
+      "empowerment"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "unlocking one's potential",
+    "typical_lexicon": [
+      "finding oneself",
+      "breaking free",
+      "taking control"
+    ],
+    "song_title": "Hey Jude",
+    "song_year": 1968,
+    "song_date": "10 Sep"
+  },
+  {
+    "node1": "don't carry the world upon your shoulders",
+    "node2": "it's a fool who plays it cool by making his world a little colder",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "responsibility",
+      "balance",
+      "consequences"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "overburdening oneself with others' problems",
+    "typical_lexicon": [
+      "shouldering the blame",
+      "taking on too much",
+      "inner turmoil"
+    ],
+    "song_title": "Hey Jude",
+    "song_year": 1968,
+    "song_date": "10 Sep"
+  },
+  {
+    "node1": "you have found her, now go and get her",
+    "node2": "remember to let her into your heart",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "love",
+      "connection",
+      "commitment"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "sealing a bond with someone",
+    "typical_lexicon": [
+      "found love",
+      "sealed deal",
+      "true connection"
+    ],
+    "song_title": "Hey Jude",
+    "song_year": 1968,
+    "song_date": "10 Sep"
+  },
+  {
+    "node1": "so let it out and let it in",
+    "node2": "begin to make it better",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "freedom",
+      "release",
+      "new beginnings"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "unlocking one's true potential",
+    "typical_lexicon": [
+      "letting go",
+      "embracing change",
+      "growth"
+    ],
+    "song_title": "Hey Jude",
+    "song_year": 1968,
+    "song_date": "10 Sep"
+  },
+  {
+    "node1": "the movement you need is on your shoulder",
+    "node2": "you'll do",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "inner strength",
+      "self-confidence",
+      "self-reliance"
+    ],
+    "dominant_emotion": "confidence",
+    "symbolic_layer": "trust in one's abilities",
+    "typical_lexicon": [
+      "inner voice",
+      "guiding light",
+      "trust oneself"
+    ],
+    "song_title": "Hey Jude",
+    "song_year": 1968,
+    "song_date": "10 Sep"
+  },
+  {
+    "node1": "home",
+    "node2": "belonging",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "longing",
+      "roots",
+      "identity"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "nostalgia",
+    "typical_lexicon": [
+      "where you once belonged",
+      "loner",
+      "get back"
+    ],
+    "song_title": "Get Back",
+    "song_year": 1969,
+    "song_date": "29 Apr"
+  },
+  {
+    "node1": "Loretta",
+    "node2": "Jo Jo",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "identity",
+      "gender",
+      "performance"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "transgression",
+    "typical_lexicon": [
+      "man",
+      "woman",
+      "got it coming"
+    ],
+    "song_title": "Get Back",
+    "song_year": 1969,
+    "song_date": "29 Apr"
+  },
+  {
+    "node1": "get back",
+    "node2": "where you once belonged",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "returning",
+      "roots",
+      "identity"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "homecoming",
+    "typical_lexicon": [
+      "belonging",
+      "homeland",
+      "roots"
+    ],
+    "song_title": "Get Back",
+    "song_year": 1969,
+    "song_date": "29 Apr"
+  },
+  {
+    "node1": "sweet",
+    "node2": "Loretta Martin",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "allure",
+      "charm",
+      "transgression"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "seduction",
+    "typical_lexicon": [
+      "got it coming",
+      "woman",
+      "man"
+    ],
+    "song_title": "Get Back",
+    "song_year": 1969,
+    "song_date": "29 Apr"
+  },
+  {
+    "node1": "high-heel shoes",
+    "node2": "low-neck sweater",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "fashion",
+      "performance",
+      "transgression"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "drag",
+    "typical_lexicon": [
+      "high-heel shoes",
+      "low-neck sweater",
+      "man"
+    ],
+    "song_title": "Get Back",
+    "song_year": 1969,
+    "song_date": "29 Apr"
+  },
+  {
+    "node1": "mommy",
+    "node2": "Loretta",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "maternal love",
+      "care",
+      "transgression"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "homecoming",
+    "typical_lexicon": [
+      "waiting for you",
+      "belonging",
+      "roots"
+    ],
+    "song_title": "Get Back",
+    "song_year": 1969,
+    "song_date": "29 Apr"
+  },
+  {
+    "node1": "Holland",
+    "node2": "France",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "travel",
+      "immigration",
+      "Europe"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "geographical escape",
+    "typical_lexicon": [
+      "southampton",
+      "paris",
+      "amsterdam",
+      "seine",
+      "gibraltar"
+    ],
+    "song_title": "The Ballad of John and Yoko",
+    "song_year": 1969,
+    "song_date": "10 Jun"
+  },
+  {
+    "node1": "crucify me",
+    "node2": "Christ",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "sacrifice",
+      "punishment",
+      "religion"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "martyrdom",
+    "typical_lexicon": [
+      "easy",
+      "hard",
+      "going"
+    ],
+    "song_title": "The Ballad of John and Yoko",
+    "song_year": 1969,
+    "song_date": "10 Jun"
+  },
+  {
+    "node1": "peace",
+    "node2": "bed",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "relaxation",
+      "love",
+      "intimacy"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "idyllic escape",
+    "typical_lexicon": [
+      "chocolate cake",
+      "newspapers",
+      "press"
+    ],
+    "song_title": "The Ballad of John and Yoko",
+    "song_year": 1969,
+    "song_date": "10 Jun"
+  },
+  {
+    "node1": "soul",
+    "node2": "money",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "spirituality",
+      "materialism"
+    ],
+    "dominant_emotion": "spiritual crisis",
+    "symbolic_layer": "eternal significance",
+    "typical_lexicon": [
+      "rainy day",
+      "charity",
+      "poor"
+    ],
+    "song_title": "The Ballad of John and Yoko",
+    "song_year": 1969,
+    "song_date": "10 Jun"
+  },
+  {
+    "node1": "gurus",
+    "node2": "drag",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "spirituality",
+      "materialism"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "transcendence",
+    "typical_lexicon": [
+      "chocolate cake",
+      "newspapers"
+    ],
+    "song_title": "The Ballad of John and Yoko",
+    "song_year": 1969,
+    "song_date": "10 Jun"
+  },
+  {
+    "node1": "press",
+    "node2": "success",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "media",
+      "public image"
+    ],
+    "dominant_emotion": "professionalism",
+    "symbolic_layer": "image management",
+    "typical_lexicon": [
+      "fifty acorns",
+      "sack"
+    ],
+    "song_title": "The Ballad of John and Yoko",
+    "song_year": 1969,
+    "song_date": "10 Jun"
+  },
+  {
+    "node1": "lover",
+    "node2": "woos",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "love",
+      "attraction"
+    ],
+    "dominant_emotion": "admiration",
+    "symbolic_layer": "romantic interest",
+    "typical_lexicon": [
+      "move",
+      "style",
+      "smile"
+    ],
+    "song_title": "Something",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "believe",
+    "node2": "how",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "faith",
+      "certainty"
+    ],
+    "dominant_emotion": "conviction",
+    "symbolic_layer": "commitment",
+    "typical_lexicon": [
+      "know",
+      "need",
+      "show"
+    ],
+    "song_title": "Something",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "style",
+    "node2": "shows",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "expression",
+      "personality"
+    ],
+    "dominant_emotion": "appreciation",
+    "symbolic_layer": "artistic flair",
+    "typical_lexicon": [
+      "move",
+      "woo",
+      "believe"
+    ],
+    "song_title": "Something",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "smile",
+    "node2": "knows",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "joy",
+      "intuition"
+    ],
+    "dominant_emotion": "happiness",
+    "symbolic_layer": "inner peace",
+    "typical_lexicon": [
+      "love",
+      "attraction",
+      "faith"
+    ],
+    "song_title": "Something",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "leave",
+    "node2": "now",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "departure",
+      "separation"
+    ],
+    "dominant_emotion": "sorrow",
+    "symbolic_layer": "loss of intimacy",
+    "typical_lexicon": [
+      "believe",
+      "know",
+      "need"
+    ],
+    "song_title": "Something",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "will",
+    "node2": "grow",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "future",
+      "development"
+    ],
+    "dominant_emotion": "optimism",
+    "symbolic_layer": "hope for the future",
+    "typical_lexicon": [
+      "love",
+      "believe",
+      "show"
+    ],
+    "song_title": "Something",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "stick",
+    "node2": "around",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "commitment",
+      "loyalty"
+    ],
+    "dominant_emotion": "dedication",
+    "symbolic_layer": "lasting bond",
+    "typical_lexicon": [
+      "know",
+      "show",
+      "believe"
+    ],
+    "song_title": "Something",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "think",
+    "node2": "her",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "memory",
+      "recollection"
+    ],
+    "dominant_emotion": "nostalgia",
+    "symbolic_layer": "cherished memories",
+    "typical_lexicon": [
+      "love",
+      "attraction",
+      "smile"
+    ],
+    "song_title": "Something",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "thing",
+    "node2": "shows",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "expression",
+      "personality"
+    ],
+    "dominant_emotion": "appreciation",
+    "symbolic_layer": "artistic flair",
+    "typical_lexicon": [
+      "style",
+      "smile",
+      "believe"
+    ],
+    "song_title": "Something",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "flat-top",
+    "node2": "holy roller",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "youth culture",
+      "counterculture"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "nonconformity",
+    "typical_lexicon": [
+      "groovin'",
+      "ju-ju eyeball",
+      "shoeshine"
+    ],
+    "song_title": "Come Together",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "Coca-Cola",
+    "node2": "monkey finger",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "capitalism",
+      "exploitation"
+    ],
+    "dominant_emotion": "disgust",
+    "symbolic_layer": "excess",
+    "typical_lexicon": [
+      "joker",
+      "toe-jam football"
+    ],
+    "song_title": "Come Together",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "free",
+    "node2": "over me",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "freedom",
+      "love"
+    ],
+    "dominant_emotion": "longing",
+    "symbolic_layer": "transcendence",
+    "typical_lexicon": [
+      "come together"
+    ],
+    "song_title": "Come Together",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "walrus gumboot",
+    "node2": "Ono sideboard",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "fashion",
+      "counterculture"
+    ],
+    "dominant_emotion": "playfulness",
+    "symbolic_layer": "innovation",
+    "typical_lexicon": [
+      "spinal cracker"
+    ],
+    "song_title": "Come Together",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "roller-coaster",
+    "node2": "early warnin'",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "life",
+      "uncertainty"
+    ],
+    "dominant_emotion": "melancholy",
+    "symbolic_layer": "risk-taking",
+    "typical_lexicon": [
+      "muddy water",
+      "mojo filter"
+    ],
+    "song_title": "Come Together",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "one and one and one is three",
+    "node2": "good-lookin'",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "mathematics",
+      "perception"
+    ],
+    "dominant_emotion": "surrealism",
+    "symbolic_layer": "paradox",
+    "typical_lexicon": [
+      "hard to see"
+    ],
+    "song_title": "Come Together",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "come together",
+    "node2": "over me",
+    "relation_type": "emotional_association",
+    "topic_terms": [
+      "love",
+      "unity"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "togetherness",
+    "typical_lexicon": [],
+    "song_title": "Come Together",
+    "song_year": 1969,
+    "song_date": "08 Nov"
+  },
+  {
+    "node1": "trouble",
+    "node2": "Mother Mary",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "trouble",
+      "darkness",
+      "wisdom"
+    ],
+    "dominant_emotion": "comfort",
+    "symbolic_layer": "reassurance",
+    "typical_lexicon": [
+      "times of trouble",
+      "hour of darkness",
+      "spoken words",
+      "whisper wisdom"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "Mother Mary",
+    "node2": "wisdom",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "wisdom",
+      "darkness",
+      "trouble"
+    ],
+    "dominant_emotion": "serenity",
+    "symbolic_layer": "guidance",
+    "typical_lexicon": [
+      "words of wisdom",
+      "spoken words",
+      "whispering"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "answer",
+    "node2": "chance",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "answer",
+      "chance",
+      "parted"
+    ],
+    "dominant_emotion": "hope",
+    "symbolic_layer": "optimism",
+    "typical_lexicon": [
+      "there will be an answer",
+      "still a chance"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "night",
+    "node2": "light",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "night",
+      "light"
+    ],
+    "dominant_emotion": "peacefulness",
+    "symbolic_layer": "illumination",
+    "typical_lexicon": [
+      "shines on me",
+      "until tomorrow"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "music",
+    "node2": "Mother Mary",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "music",
+      "Mother Mary"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "spirituality",
+    "typical_lexicon": [
+      "sound of music",
+      "speaking words"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "trouble",
+    "node2": "wisdom",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "trouble",
+      "darkness",
+      "wisdom"
+    ],
+    "dominant_emotion": "comfort",
+    "symbolic_layer": "reassurance",
+    "typical_lexicon": [
+      "times of trouble",
+      "hour of darkness",
+      "spoken words"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "answer",
+    "node2": "parted",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "answer",
+      "chance",
+      "parted"
+    ],
+    "dominant_emotion": "hope",
+    "symbolic_layer": "optimism",
+    "typical_lexicon": [
+      "still a chance",
+      "there will be an answer"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "wisdom",
+    "node2": "whisper",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "wisdom",
+      "darkness",
+      "trouble"
+    ],
+    "dominant_emotion": "serenity",
+    "symbolic_layer": "guidance",
+    "typical_lexicon": [
+      "spoken words",
+      "whispering"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "music",
+    "node2": "wisdom",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "music",
+      "Mother Mary"
+    ],
+    "dominant_emotion": "joy",
+    "symbolic_layer": "spirituality",
+    "typical_lexicon": [
+      "sound of music",
+      "speaking words"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "light",
+    "node2": "tomorrow",
+    "relation_type": "metaphoric",
+    "topic_terms": [
+      "night",
+      "light"
+    ],
+    "dominant_emotion": "peacefulness",
+    "symbolic_layer": "illumination",
+    "typical_lexicon": [
+      "shines on me",
+      "until tomorrow"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "trouble",
+    "node2": "Mother Mary",
+    "relation_type": "contextual",
+    "topic_terms": [
+      "trouble",
+      "darkness",
+      "wisdom"
+    ],
+    "dominant_emotion": "comfort",
+    "symbolic_layer": "reassurance",
+    "typical_lexicon": [
+      "times of trouble",
+      "hour of darkness",
+      "spoken words"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  },
+  {
+    "node1": "answer",
+    "node2": "Mother Mary",
+    "relation_type": "co-occurrence",
+    "topic_terms": [
+      "answer",
+      "chance",
+      "parted"
+    ],
+    "dominant_emotion": "hope",
+    "symbolic_layer": "optimism",
+    "typical_lexicon": [
+      "still a chance",
+      "there will be an answer"
+    ],
+    "song_title": "Let It Be",
+    "song_year": 1970,
+    "song_date": "14 Mar"
+  }
+]
