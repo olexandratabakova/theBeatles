@@ -3,6 +3,14 @@
 This repository contains a computational linguistics study of **The Beatles'** discography. Using the **ConnexaData** methodology, this project visualizes how the band’s lyrical themes and semantic networks evolved over a decade of creative transformation.
 
 ---
+## Abstract
+Semantic Fields and Lexical Features of The Beatles Song Lyrics
+The study focuses on examining the semantic fields and lexical features of The Beatles' lyrics. The band was extremely popular in the 1960s and 1970s, so the characteristic vocabulary and main images that influenced the perception of listeners were identified. This is still relevant today, both because of their popularity and because of The Beatles' influence on music and people. Twenty-nine compositions from the Official Singles Chart were selected for analysis. The first chapter highlights the theoretical foundations for studying lexical-semantic fields. The second chapter reviews methods for determining these fields, and the third chapter analyses the band's song lyrics using these methods and a developed programme for automated processing.
+
+The work covers four periods (1960–62, 1962–64, 1965–67, 1968–70) of The Beatles, which were identified and analysed separately in order to track changes in the vocabulary of the lyrics. This analysis made it possible to identify characteristic vocabulary using computer technology and classical linguistic methods. Non-obvious images and words in the lyrics were identified using Large Language Models (LLM) based on semantic and semiotic analysis, and supplemented and verified using traditional methods. To confirm the results, a quantitative analysis was performed, showing the number of times words were used in each period. In total, five word usage diagrams and eight semantic maps were created, showing the connections and cores of the fields. This research may assist in the study of semantic fields using automated programmes with classical linguistic methods.
+
+Keywords: semantic fields, The Beatles, lexical-semantic fields, LLM, semantic analysis, quantitative analysis, lexical analysis.
+
 
 ## Research Overview
 
