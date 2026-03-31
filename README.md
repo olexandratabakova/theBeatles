@@ -46,3 +46,11 @@ This project utilizes a specialized version of the **ConnexaData** engine:
 * **NetworkX** — For calculating graph centrality and community detection.
 * **Matplotlib / Plotly** — Rendering high-resolution semantic maps.
 * **LLM Integration** — Extracting semantic relationships with high precision.
+
+---
+
+## Project Poster (Summary)
+
+Below is a poster summarizing the entire research project, object of research, methods, and key visualizations.
+
+<img width="4760" height="6736" alt="Poster" src="https://github.com/user-attachments/assets/789492c7-b4ab-4a3c-bcc9-2683a73da3ce" />
